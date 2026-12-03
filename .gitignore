@@ -1,0 +1,29 @@
+# runtime / machine-local artifacts (regenerated automatically)
+.venv/
+__pycache__/
+*.pyc
+*.bak
+wechatauto_logs/
+
+# generated per-machine / per-user state
+.agents/mcp.json
+wechat_reader_mcp/config.json
+wechat_reader_mcp/data/
+
+# chat data and decrypted database copies must never be committed,
+# wherever data_dir / out_dir / media_dir happen to point
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.jsonl
+*.jsonl.migrated
+*.log
+service.json
+wx_snapshot/
+media/
+/exports/
+/data/
+.env
+.zcode/
